@@ -4,57 +4,46 @@ In config.json:
 ```"securitysystem": "enabled"```
 
 In Fibaro Home Center:
-* Create a GlobalVariable named SecuritySystem with the following values:
-
-
+* Create an **Enumerated variable** named `SecuritySystem` with the following values:
 		. StayArmed
 		. AwayArmed
 		. NightArmed
 		. Disarmed
 		. AlarmTriggered
 
-* Create a scene for setting arming status of devices and update the previous global variable. Scene names must be:
+* Create the following **Alarm Zones** in the Alarm Zones panel in the settings section (order is important):
+                . StayZone
+		. AwayZone
+		. NightZone
 
+* For each security zone select the appropriate sensors.
 
-		. SetStayArmed
-		. SetAwayArmed
-		. SetNightArmed
-		. SetDisarmed
-		. SetAlarmTriggered
+* Create a `SetAlarmTriggered` scene in the Alarm Scenes panel in the settings section that set the `SecuritySystem` variable to `AlarmTriggered`. The scene can also contain action logic to manage the alarm, eg: activate a siren.
 
-* Scene must have flag "Do not allow alarm to stop scene while alarm is running" checked.
+* Create a scene for setting arming status of devices and update the previous global variable. Scene names and code **MUST** be:
 
-
-Example scene Lua code for SetNightArmed (device IDs are just examples):
-
+    + SetStayArmed:
 ```
---[[
-%% properties
-%% events
-%% globals
---]]
-
-fibaro:call(200, "setArmed", "0");
-fibaro:call(201, "setArmed", "1");
-fibaro:call(203, "setArmed", "0");
-fibaro:call(204, "setArmed", "1");
-fibaro:call(301, "setArmed", "0");
-fibaro:call(310, "setArmed", "1");
-fibaro:call(400, "setArmed", "0");
-
-fibaro:setGlobal("SecuritySystem", "NightArmed")
-
+        fibaro.alarm("disarm")
+        fibaro.alarm(1, "arm")
+        fibaro.setGlobalVariable("SecuritySystem", "StayArmed")
 ```
-The SetAlarmTriggered MUST contain the following code plus any logic you want to execute after the alarm is triggered (ex.: turn on a siren):
-
+    + SetAwayArmed
 ```
---[[
-%% properties
-%% events
-%% globals
---]]
-
-fibaro:setGlobal("SecuritySystem", "AlarmTriggered")
-
+        fibaro.alarm("disarm")
+        fibaro.alarm(2, "arm")
+        fibaro.setGlobalVariable("SecuritySystem", "AwayArmed")
 ```
-* In Alarm Panel of Fibaro Home Center the SetAlarmTriggered scene MUST be added (advance section) and activated.
+    + SetNightArmed
+```
+        fibaro.alarm("disarm")
+        fibaro.alarm(3, "arm")
+        fibaro.setGlobalVariable("SecuritySystem", "NightArmed")
+```
+    + SetDisarmed
+```
+        fibaro.alarm("disarm")
+        fibaro.setGlobalVariable("SecuritySystem", "Disarmed")
+```
+
+* Scene must have flag `Do not stop scene when alarm breached` checked.
