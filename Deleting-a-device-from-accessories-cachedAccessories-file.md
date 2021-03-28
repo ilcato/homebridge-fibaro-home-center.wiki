@@ -1,6 +1,8 @@
 In order to fix problems sometimes it is necessary to remove a device from the accessories cache managed by homebridge.
 
-This is a way to do it:
+Two options:
+1. Use the homebridge UI
+2. Use this script:
 
 * Install jq (https://stedolan.github.io/jq/)
 * Use the following statement within the accessories directory:
