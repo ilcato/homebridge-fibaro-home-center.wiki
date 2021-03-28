@@ -1,0 +1,1 @@
+Any scenes with a name that start with _ will be added to HomeKit as a momentary switch with the same name without the _.
