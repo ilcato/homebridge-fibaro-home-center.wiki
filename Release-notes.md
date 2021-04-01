@@ -1,4 +1,3 @@
-# Release notes
 Version 1.1.12
 + Fix Global variables set issue
 
