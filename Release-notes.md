@@ -1,3 +1,7 @@
+Version 1.1.13
++ Fix Global variables get issue
++ Cleanup code
+
 Version 1.1.12
 + Fix Global variables set issue
 
