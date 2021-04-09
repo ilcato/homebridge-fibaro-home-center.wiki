@@ -1,3 +1,6 @@
+Version 1.1.14
++ Added global variable dimmers
+
 Version 1.1.13
 + Fix Global variables get issue
 + Cleanup code
