@@ -1,5 +1,5 @@
 Version 1.1.15
-+Fix ca.cer error when not using URL param
++ Fix ca.cer error when not using URL param
 
 Version 1.1.14
 + Added global variable dimmers
