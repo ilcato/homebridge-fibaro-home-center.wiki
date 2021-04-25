@@ -1,3 +1,8 @@
+Version 1.2.1
++ Refactoring
++ Fix issue #48
++ Fix Global Variable dimmers blinks
+
 Version 1.1.17
 + Fixed issue #20
 
