@@ -1,3 +1,7 @@
+Version 1.2.2
++ Expose climate zones as thermostats (only heating zones for HC2)
++ Remove previous (not working) thermostat implementation
+
 Version 1.2.1
 + Refactoring
 + Fix issue #48
