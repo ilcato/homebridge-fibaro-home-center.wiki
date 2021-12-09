@@ -1,3 +1,8 @@
+Version 1.2.3
++ Restore Virtual Devices for Home Center 2
++ Removed Logitech Harmony implementation. Please use the specific homebridge plugin
++ Fix some bugs
+
 Version 1.2.2
 + Expose climate zones as thermostats (only heating zones for HC2)
 + Remove previous (not working) thermostat implementation
