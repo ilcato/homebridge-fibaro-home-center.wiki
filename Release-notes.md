@@ -1,3 +1,6 @@
+Version 1.2.4
++ Removed again Virtual Devices for Home Center 2 - Cannot fully test it
+
 Version 1.2.3
 + Restore Virtual Devices for Home Center 2
 + Removed Logitech Harmony implementation. Please use the specific homebridge plugin
