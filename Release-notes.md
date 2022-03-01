@@ -1,3 +1,9 @@
+
+Version 1.2.7
++ Use ca.cer only for https urls
++ Support for garage door opener additonal states (opening, closing, stopped)
++ update dependencies
+
 Version 1.2.4
 + Removed again Virtual Devices for Home Center 2 - Cannot fully test it
 
