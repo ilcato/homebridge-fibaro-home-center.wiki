@@ -1,3 +1,6 @@
+Version 1.2.8
++ Use admin user for setting global variables
++ Added partial support to Nice roller shutters
 
 Version 1.2.7
 + Use ca.cer only for https urls
