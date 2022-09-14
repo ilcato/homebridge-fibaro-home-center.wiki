@@ -1,3 +1,13 @@
+Version 1.2.14
++ Fixed double call #72 #108 #111
+
+Version 1.2.10
+ + Fix service type for Wall Socket binarySwitch #114
+ + Support multilevel sensor
+ + Support doorbell
+ + Support valve
+ + Increase max target temperature to 100
+
 Version 1.2.8
 + Use admin user for setting global variables
 + Added partial support to Nice roller shutters
