@@ -1,3 +1,6 @@
+Version 1.2.15
++ Added support for Nice Roller shutter
+
 Version 1.2.14
 + Fixed double call #72 #108 #111
 
