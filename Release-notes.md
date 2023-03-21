@@ -1,3 +1,7 @@
+Version 1.2.16
++ Added support for Elero Roller shutter 
++ Cleanup code
+
 Version 1.2.15
 + Added support for Nice Roller shutter
 
