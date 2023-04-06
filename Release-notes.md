@@ -1,3 +1,6 @@
+Version 1.2.17
++ Fixed issue #107
+
 Version 1.2.16
 + Added support for Elero Roller shutter 
 + Cleanup code
