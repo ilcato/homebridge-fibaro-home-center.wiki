@@ -1,3 +1,6 @@
+Version 1.2.18
++ Fixed issue #139
+
 Version 1.2.17
 + Fixed issue #107
 
